@@ -1,0 +1,1 @@
+This project is a test project aimed at teaching users how to effectively use Git and GitHub.
